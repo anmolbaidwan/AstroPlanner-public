@@ -1,0 +1,40 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Xcode user state & local build artifacts
+xcuserdata/
+*.xcuserstate
+*.xcscmblueprint
+*.xccheckout
+*.moved-aside
+DerivedData/
+build/
+.build/
+*.hmap
+*.ipa
+*.dSYM.zip
+*.dSYM
+*.xcarchive
+*.xcresult
+
+# SwiftPM & local caches
+.swiftpm/
+Packages/
+*.swp
+*~
+__pycache__/
+*.py[cod]
+
+# Secrets, environment files & Apple signing artifacts
+.env
+.env.*
+*.p12
+*.mobileprovision
+*.cer
+*.key
+*.p8
+*.pem
+AuthKey_*.p8
